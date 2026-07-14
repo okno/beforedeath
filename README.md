@@ -10,7 +10,7 @@ Tutto il materiale in questa repo è una divulgazione personale di Pawel. Non è
 
 ## Contenuti
 
-- `PRE MORTE - Pawel.docx`: documento Word principale, senza cognome nel titolo o nei metadati pubblici.
+- `Death Note by Pawel Zorzan Urban.docx`: documento Word principale.
 - `PRE_MORTE_IT.md`: versione italiana.
 - `PRE_MORTE_CH-IT.md`: versione per Svizzera italiana, con nota locale di ascolto e crisi.
 - `BEFORE_DEATH_EN.md`: versione inglese.
